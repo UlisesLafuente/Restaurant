@@ -1,6 +1,5 @@
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Comparator;
 
 public class Main {
     public static void main(String[] args) {
@@ -11,7 +10,7 @@ public class Main {
         restaurants.add(new Restaurant("Ginos", 5));
         restaurants.add(new Restaurant("Albatros", 7));
 
-        Collections.sort(restaurants, (r1, r2) -> r1.compare(r1,r2));
+        Collections.sort(restaurants, (r1, r2) -> r1.compare(r1, r2));
 
         Restaurant duplicated = new Restaurant("New York", 10);
         Restaurant notDuplicated = new Restaurant("Fermoso", 10);

@@ -13,12 +13,13 @@ public class Restaurant implements Comparator<Restaurant> {
 
     @Override
     public int compare(Restaurant r1, Restaurant r2) {
-            return r1.getName().compareTo(r2.getName());
+        return r1.getName().compareTo(r2.getName());
     }
 
     public String getName() {
         return this.name;
     }
+
     public int getScore() {
         return this.score;
     }
